@@ -2,41 +2,95 @@
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- 1. Cold open: the prompter rolls her old script and rests on the offer ---------- */
+  /* ---------- 1. Cold open: the prompter rolls her script, then keeps rolling it on a loop ---------- */
   const prompter = document.querySelector('.open .prompter');
+  const wrap = prompter.parentElement;
   const list = document.getElementById('hero-lines');
   const cue = prompter.querySelector('.cue');
+  const toggle = document.getElementById('prompter-toggle');
+  const orig = [...list.children];
+  const loop = !reduce;
+  /* for a seamless wrap, a full copy of the script sits above it and another below it */
+  const ghost = li => {
+    const c = li.cloneNode(true);
+    c.setAttribute('aria-hidden', 'true'); c.classList.remove('is-on');
+    const h = c.querySelector('h1');
+    if (h) { const d = document.createElement('div'); d.className = 'as-h1'; d.textContent = h.textContent; h.replaceWith(d); }
+    return c;
+  };
+  if (loop) { list.prepend(...orig.map(ghost)); list.append(...orig.map(ghost)); wrap.classList.add('loop'); }
   const lines = [...list.children];
-  let active = 2;
+  const FIRST = loop ? 4 : 0;          /* index of "Hi, I'm Cassandra Robinson." */
+  let active = loop ? FIRST : 2;
   function place(i, instant) {
+    if (instant) list.classList.add('snap');
     lines.forEach((li, k) => li.classList.toggle('is-on', k === i));
     const mid = prompter.clientHeight / 2;
     const li = lines[i];
-    /* at rest on the offer, the whole script sits in view when it fits, so her name reads too */
-    const fits = list.offsetHeight <= prompter.clientHeight - 24;
-    const y = (i === 2 && fits) ? mid - list.offsetHeight / 2 : mid - (li.offsetTop + li.offsetHeight / 2);
-    if (instant) list.style.transition = 'none';
+    /* without the loop, the script rests whole on the offer when it fits, so her name reads too */
+    const fits = !loop && list.offsetHeight <= prompter.clientHeight - 24;
+    const y = fits ? mid - list.offsetHeight / 2 : mid - (li.offsetTop + li.offsetHeight / 2);
+    if (instant) { list.style.transition = 'none'; if (cue) cue.style.transition = 'none'; }
     list.style.transform = `translateY(${y}px)`;
-    if (cue) cue.style.top = `${y + li.offsetTop + li.offsetHeight / 2}px`;
-    if (instant) { void list.offsetHeight; list.style.transition = ''; }
+    if (cue) cue.style.setProperty('--cy', `${y + li.offsetTop + li.offsetHeight / 2}px`);
+    if (instant) { void list.offsetHeight; list.style.transition = ''; if (cue) cue.style.transition = ''; list.classList.remove('snap'); }
     list.classList.add('placed');
   }
-  if (reduce) {
-    place(active, true);
-  } else {
-    active = 0;
-    place(0, true);
-    const seq = [[0, 900], [1, 1900], [2, 3000]];
-    seq.forEach(([i, t]) => setTimeout(() => { active = i; place(i); }, t));
+
+  /* how long each line holds before the roll: the offer holds longest */
+  const holds = [1500, 1500, 3200, 1500];
+  let timer = null, held = false, paused = false, onScreen = true;
+  const lineOf = i => (i - FIRST + 4) % 4;
+  function step() {
+    timer = null;
+    active += 1;
+    place(active);
+    if (active === FIRST + 4) {
+      /* we are on the copy of the first line: once the roll lands, swap to the real one (identical view) */
+      setTimeout(() => { active = FIRST; place(active, true); }, 950);
+    }
+    schedule();
   }
+  function schedule() {
+    if (!loop || timer || paused || held || !onScreen || document.hidden) return;
+    timer = setTimeout(step, holds[lineOf(active)]);
+  }
+  function halt() { clearTimeout(timer); timer = null; }
+
+  const open = document.querySelector('.open');
+  /* the sequence waits for the type (at most 1.2s) so the lamp and script never reflow mid-move */
+  const fontsReady = Promise.race([document.fonts ? document.fonts.ready : Promise.resolve(), new Promise(r => setTimeout(r, 1200))]);
+  let started = false;
+  fontsReady.then(() => {
+    open.classList.add('strike');
+    if (!loop) { place(active, true); goLive(); return; }
+    place(active, true);
+    started = true;
+    /* the lamp settles lit at 48% of its 1.1s strike; the glass catches its spill then */
+    setTimeout(goLive, 530);
+    timer = setTimeout(step, 650);
+  });
   addEventListener('resize', () => place(active, true));
-  document.fonts && document.fonts.ready.then(() => place(active, true));
+
+  if (loop) {
+    /* pause control, hover to read, and no rolling while off screen or in a background tab */
+    toggle.addEventListener('click', () => {
+      paused = !paused;
+      toggle.setAttribute('aria-pressed', String(paused));
+      toggle.setAttribute('aria-label', paused ? 'Play the teleprompter' : 'Pause the teleprompter');
+      toggle.firstElementChild.firstElementChild.setAttribute('href', paused ? '#i-play' : '#i-pause');
+      if (paused) halt(); else if (started) schedule();
+    });
+    prompter.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { held = true; halt(); } });
+    prompter.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') { held = false; if (started) schedule(); } });
+    new IntersectionObserver(([e]) => { onScreen = e.isIntersecting; if (onScreen) { if (started) schedule(); } else halt(); }).observe(prompter);
+    document.addEventListener('visibilitychange', () => { if (document.hidden) halt(); else if (started) schedule(); });
+  }
 
   /* ---------- 1b. Tape counter: the visitor's own take runs from the moment they arrive ---------- */
   const tc = document.getElementById('tc');
   const tcSub = document.getElementById('tc-sub');
-  const open = document.querySelector('.open');
-  const goLive = () => { open.classList.add('is-live'); startTc(); };
+  function goLive() { open.classList.add('is-live'); startTc(); }
   function startTc() {
   if (tc && !reduce) {
     const t0 = Date.now(), limit = 20 * 60;
@@ -57,8 +111,7 @@
     tc.textContent = '00:20:00';
   }
   }
-  /* the lamp's flicker settles at about 0.82s (power keyframe: 48% of 1.4s after a 0.15s delay) */
-  if (reduce) goLive(); else setTimeout(goLive, 820);
+
 
   /* ---------- 2. Your turn: record, twenty minutes, the prompter walks your lines ---------- */
   const studio = document.getElementById('studio');

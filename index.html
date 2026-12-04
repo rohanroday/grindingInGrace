@@ -19,6 +19,8 @@
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></symbol>
   <symbol id="i-cue" viewBox="0 0 24 24"><path d="M5 3l15 9-15 9z" fill="currentColor"/></symbol>
   <symbol id="i-mic" viewBox="0 0 24 24"><rect x="8.5" y="2.5" width="7" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5M8 21.5h8" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5L19.5 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V4H4v12h4" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
 </svg>
@@ -44,6 +46,7 @@
   <section class="open" aria-labelledby="hero-title">
     <div class="lamp" aria-hidden="true"><span>On air</span></div>
 
+    <div class="prompter-wrap">
     <div class="prompter" aria-label="Teleprompter">
       <span class="cue" aria-hidden="true"><svg><use href="#i-cue"/></svg></span>
       <ol class="lines" id="hero-lines">
@@ -52,6 +55,8 @@
         <li class="is-on"><h1 id="hero-title">Build your brand for His Kingdom.</h1></li>
         <li>I look forward to connecting.</li>
       </ol>
+    </div>
+    <button type="button" class="prompter-toggle" id="prompter-toggle" aria-pressed="false" aria-label="Pause the teleprompter"><svg aria-hidden="true"><use href="#i-pause"/></svg></button>
     </div>
 
     <div class="desk">

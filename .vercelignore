@@ -1,0 +1,8 @@
+# planning notes and design-tool files stay out of the live site
+.impeccable/
+.archive/
+.taste-skill/
+.claude/
+PRODUCT.md
+DESIGN.md
+assets/credits.json
