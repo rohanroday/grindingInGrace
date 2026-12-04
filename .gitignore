@@ -1,0 +1,10 @@
+# working files that don't belong on the site
+.archive/
+.impeccable/review/
+.impeccable/serve.log
+.impeccable/config.local.json
+.taste-skill/
+.claude/
+node_modules/
+.DS_Store
+Thumbs.db
