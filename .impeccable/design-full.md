@@ -46,7 +46,7 @@ typography:
     fontWeight: 400
     lineHeight: 1.65
   voice:
-    fontFamily: "Fraunces, Georgia, serif"
+    fontFamily: ""Bodoni Moda", Georgia, serif"
     fontStyle: italic
     fontWeight: 500
     purpose: "Spoken words only: the big testimonial, the dare quote, scripture, the footer sign-off."
@@ -79,7 +79,7 @@ spacing:
 ## Type
 
 - **Onest** for everything structural: display 800 at -0.04em, headings 800 balanced, UI 600-700, body 400 at 1.65.
-- **Fraunces italic** is the voice, used only where someone is speaking or scripture is quoted. Never in the h1.
+- **Bodoni Moda italic** is the voice, used only where someone is speaking or scripture is quoted. Never in the h1.
 - The hero accent is colour, not a different face: line two of the h1 is the same Onest 800 in gold.
 
 ## Components

@@ -119,6 +119,51 @@
         ],
         "createdAt": "2026-12-05T04:44:49.549Z",
         "reason": "New navy/gold world; DESIGN.md being rewritten"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-05T04:50:06.049Z",
+        "reason": "Nav links sit over the navy hero or the solid navy nav bar; static check measures them against white body"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "archivo",
+        "files": [
+          "credits.html"
+        ],
+        "createdAt": "2026-12-05T04:50:06.841Z",
+        "reason": "credits.html is the retired On Air credits page, no longer linked"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "bodoni moda",
+        "files": [
+          "credits.html"
+        ],
+        "createdAt": "2026-12-05T04:50:07.607Z",
+        "reason": "credits.html is the retired On Air credits page, no longer linked"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "bodoni moda",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-05T04:50:08.372Z",
+        "reason": "Voice face, declared in DESIGN.md"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-05T05:46:10.074Z",
+        "reason": "User-supplied brand palette: resources/colour pallet.jpeg is cream #f3e0cf; user asked for the site to follow that palette (2026-12-05)"
       }
     ]
   }

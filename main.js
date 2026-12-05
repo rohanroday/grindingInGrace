@@ -1,19 +1,18 @@
-/* Grinding in Grace · interactions
-   Each piece has one job: the nav stays readable over the page, the menu opens on phones,
-   the timeline shows how far through her story you are, and the dare builds your first post. */
+/* Cassandra Robinson · interactions
+   The nav firms up once you scroll, the menu opens on phones, the current section is marked,
+   sections ease in, the timeline fills as you read, and "Your three lines" builds a first post. */
 (() => {
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- nav: solid once the hero is behind it ---------- */
+  /* ---------- nav ---------- */
   const nav = document.querySelector('.nav');
   const toggle = document.querySelector('.nav-toggle');
   const links = document.getElementById('nav-links');
   const toggleUse = toggle.querySelector('use');
-  const setSolid = () => nav.classList.toggle('is-solid', window.scrollY > 24);
+  const setSolid = () => nav.classList.toggle('is-solid', window.scrollY > 12);
   setSolid();
   window.addEventListener('scroll', setSolid, { passive: true });
 
-  /* ---------- mobile menu ---------- */
   const closeMenu = () => {
     nav.classList.remove('is-open');
     toggle.setAttribute('aria-expanded', 'false');
@@ -29,33 +28,57 @@
   });
   links.addEventListener('click', e => { if (e.target.closest('a')) closeMenu(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('is-open')) { closeMenu(); toggle.focus(); } });
-  window.matchMedia('(min-width: 901px)').addEventListener('change', e => { if (e.matches) closeMenu(); });
+  window.matchMedia('(min-width: 961px)').addEventListener('change', e => { if (e.matches) closeMenu(); });
 
-  /* ---------- nav: mark the section you are reading ---------- */
+  /* ---------- mark the section you are reading ---------- */
   const navLinks = [...links.querySelectorAll('a[href^="#"]:not(.btn)')];
-  const targets = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
-  if ('IntersectionObserver' in window && targets.length) {
-    const seen = new Map();
-    const spy = new IntersectionObserver(entries => {
-      entries.forEach(en => seen.set(en.target, en.isIntersecting));
-      const current = targets.find(t => seen.get(t));
-      navLinks.forEach(a => a.classList.toggle('is-here', !!current && a.getAttribute('href') === '#' + current.id));
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    targets.forEach(t => spy.observe(t));
+  const sections = navLinks
+    .map(a => ({ a, el: a.getAttribute('href') === '#top' ? document.querySelector('.hero') : document.querySelector(a.getAttribute('href')) }))
+    .filter(s => s.el);
+  let spyQueued = false;
+  const spy = () => {
+    spyQueued = false;
+    const mark = window.innerHeight * 0.4;
+    const current = sections.find(s => { const r = s.el.getBoundingClientRect(); return r.top <= mark && r.bottom > mark; });
+    navLinks.forEach(a => a.classList.toggle('is-here', !!current && a === current.a));
+  };
+  const askSpy = () => { if (!spyQueued) { spyQueued = true; requestAnimationFrame(spy); } };
+  spy();
+  window.addEventListener('scroll', askSpy, { passive: true });
+  window.addEventListener('resize', askSpy);
+
+  /* ---------- reveal on scroll ---------- */
+  const reveals = document.querySelectorAll('.reveal');
+  if (!reduce && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if (!en.isIntersecting) return;
+        const el = en.target;
+        // stagger siblings that arrive together
+        const sibs = [...el.parentElement.children].filter(c => c.classList.contains('reveal'));
+        const i = Math.max(0, sibs.indexOf(el));
+        el.style.transitionDelay = (Math.min(i, 4) * 70) + 'ms';
+        el.classList.add('in');
+        io.unobserve(el);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    reveals.forEach(el => io.observe(el));
+  } else {
+    reveals.forEach(el => el.classList.add('in'));
   }
 
-  /* ---------- timeline: the gold line fills as you read her story ---------- */
+  /* ---------- timeline fills as you read ---------- */
   const tl = document.getElementById('timeline');
   if (tl) {
     const items = [...tl.children];
     let queued = false;
     const paint = () => {
       queued = false;
-      const mark = window.innerHeight * 0.6;
+      const mark = window.innerHeight * 0.62;
       const r = tl.getBoundingClientRect();
       const fill = Math.min(1, Math.max(0, (mark - r.top) / r.height));
       tl.style.setProperty('--fill', reduce ? 1 : fill.toFixed(4));
-      items.forEach(li => li.classList.toggle('on', reduce || li.getBoundingClientRect().top + 30 < mark));
+      items.forEach(li => li.classList.toggle('on', reduce || li.getBoundingClientRect().top + 14 < mark));
     };
     const ask = () => { if (!queued) { queued = true; requestAnimationFrame(paint); } };
     paint();
@@ -63,7 +86,7 @@
     window.addEventListener('resize', ask);
   }
 
-  /* ---------- the dare: your three lines ---------- */
+  /* ---------- your three lines ---------- */
   const name = document.getElementById('f-name');
   const passion = document.getElementById('f-passion');
   const oName = document.getElementById('o-name');
