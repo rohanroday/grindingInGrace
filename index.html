@@ -5,292 +5,435 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Grinding in Grace · Cassandra Robinson, Personal Brand Strategist</title>
 <meta name="description" content="Cassandra Robinson helps faith-driven founders, coaches and experts build an authentic personal brand on LinkedIn: strategy, ghostwriting and visibility, rooted in faith.">
-<meta name="theme-color" content="#120a10">
+<meta name="theme-color" content="#0b1530">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,400..700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400..800&family=Fraunces:ital,opsz,wght@1,9..144,500..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></symbol>
-  <symbol id="i-cue" viewBox="0 0 24 24"><path d="M5 3l15 9-15 9z" fill="currentColor"/></symbol>
-  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="8.5" y="2.5" width="7" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5M8 21.5h8" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
-  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
-  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5L19.5 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V4H4v12h4" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8.5 5.8v12.4a.8.8 0 0 0 1.2.7l9.6-6.2a.8.8 0 0 0 0-1.4L9.7 5.1a.8.8 0 0 0-1.2.7z" fill="currentColor"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2.2l1.5-2h5.6l1.5 2h2.2A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12.8" r="3.4" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16 10.5l5-3v9l-5-3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M15.5 8.5l-2 5-5 2 2-5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4.5 19.5l1-4.2L15.8 5a2 2 0 0 1 2.8 0l.4.4a2 2 0 0 1 0 2.8L8.7 18.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M13.8 7l3.2 3.2" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="8.8" y="3" width="6.4" height="11" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M9 21h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-signal" viewBox="0 0 24 24"><path d="M4 18.5V15M9.3 18.5v-6M14.6 18.5v-9M20 18.5v-13" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5M15.5 5.6a3.2 3.2 0 0 1 0 6M17.5 14.3c1.8.6 3 2.2 3.5 4.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3.5" y="7" width="17" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3.5 12.5h17" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.5C10.3 5.2 7.8 4.6 4 4.8v13c3.8-.2 6.3.4 8 1.7 1.7-1.3 4.2-1.9 8-1.7v-13c-3.8-.2-6.3.4-8 1.7zM12 6.5v13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 20v-8M12 12c0-3.8-2.6-6.5-7-6.5 0 4.2 2.7 6.5 7 6.5zM12 14c0-3.3 2.3-5.8 6.5-5.8 0 3.7-2.4 5.8-6.5 5.8z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4.5 6.5A2 2 0 0 1 6.5 4.5h11a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H11l-4.5 3.5v-3.5h0a2 2 0 0 1-2-2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mask" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8.5 10h.01M15.5 10h.01" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M8.5 15.5h7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10 9v6M14 9v6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M15.5 8.5v-2a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 10.5v6M8 7.6v.01M11.5 16.5v-6M11.5 13c0-1.6 1.1-2.6 2.5-2.6s2.2 1 2.2 2.6v3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.8l2.5 5.2 5.6.7-4.1 3.9 1 5.6L12 16.5l-5 2.7 1-5.6-4.1-3.9 5.6-.7z" fill="currentColor"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8.8 14l-1.3 6.5L12 18l4.5 2.5-1.3-6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4.5h5.5V10M19.5 4.5L11 13M17.5 13.5v4a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
 </svg>
 
-<div class="house" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
 
-<header class="console" id="top">
-  <a class="wordmark" href="#top"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M43.6 18.2 A18 18 0 1 0 50 32 H35" fill="none" stroke="currentColor" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="14.5" r="5.5" fill="#ff4433"/></svg>Grinding in Grace</a>
-  <nav aria-label="Main">
-    <ul>
-      <li><a href="#dare">The dare</a></li>
-      <li><a href="#rundown">Services</a></li>
-      <li><a href="#podcast">Podcast</a></li>
-    </ul>
-    <span class="nav-dot" aria-hidden="true"></span>
-  </nav>
-  <a class="btn btn-live" href="#contact"><span class="tally" aria-hidden="true"></span>Book a call</a>
+<header class="nav" id="top">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Grinding in Grace, home"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M43.6 18.2 A18 18 0 1 0 50 32 H35" fill="none" stroke="currentColor" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="14.5" r="5.5" class="brand-dot"/></svg>Grinding in Grace</a>
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#story">Story</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#podcast">Podcast</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li class="nav-cta-m"><a class="btn btn-gold" href="#contact">Book a call</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-gold nav-cta" href="#contact">Book a call</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
+  </div>
 </header>
 
-<main>
+<main id="main">
 
-  <!-- ============ COLD OPEN ============ -->
-  <section class="open" aria-labelledby="hero-title">
-    <div class="lamp" aria-hidden="true"><span>On air</span></div>
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-in wrap">
+      <a class="badge" href="#training"><span class="badge-dot" aria-hidden="true"></span>Free LinkedIn Live: Unlock Your Voice<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <h1 id="hero-title" class="hero-title"><span class="ln">Your story.</span> <span class="ln gold">Built for His Kingdom.</span></h1>
+      <p class="hero-sub">Personal brand strategy and LinkedIn ghostwriting for faith-driven founders, coaches and experts. Clarity about who you are, a voice that sounds like you, and visibility with the people you’re called to serve.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold btn-lg" href="#contact">Book a discovery call<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-line btn-lg" href="#services">See how we work</a>
+      </div>
 
-    <div class="prompter-wrap">
-    <div class="prompter" aria-label="Teleprompter">
-      <span class="cue" aria-hidden="true"><svg><use href="#i-cue"/></svg></span>
-      <ol class="lines" id="hero-lines">
-        <li>Hi, I’m Cassandra Robinson.</li>
-        <li>Here’s what I’m passionate about:</li>
-        <li class="is-on"><h1 id="hero-title">Build your brand for His Kingdom.</h1></li>
-        <li>I look forward to connecting.</li>
+      <figure class="ph ph-dark hero-video" data-placeholder="video">
+        <div class="ph-play" aria-hidden="true"><svg><use href="#i-play"/></svg></div>
+        <figcaption class="ph-label"><svg aria-hidden="true"><use href="#i-video"/></svg><span><strong>Video placeholder</strong>Cassandra’s welcome, about 60 seconds, 16:9</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ FACTS ============ -->
+  <section class="facts" aria-label="At a glance">
+    <ul class="facts-in wrap">
+      <li><svg aria-hidden="true"><use href="#i-in"/></svg><strong>58,600</strong><span>followers on LinkedIn</span></li>
+      <li><svg aria-hidden="true"><use href="#i-calendar"/></svg><strong>Since 2019</strong><span>building her brand in public</span></li>
+      <li><svg aria-hidden="true"><use href="#i-star"/></svg><strong>5.0 rated</strong><span>podcast on Apple Podcasts</span></li>
+      <li><svg aria-hidden="true"><use href="#i-award"/></svg><strong>2023</strong><span>Local Business Person, Alignable</span></li>
+    </ul>
+  </section>
+
+  <!-- ============ SOUND FAMILIAR ============ -->
+  <section class="familiar" aria-labelledby="fam-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <h2 id="fam-title" class="h2">You know you’re called to share it. <span class="soft">So why is it so hard to post?</span></h2>
+        <p class="lede">If any of these sound like you, you’re in good company. Cassandra felt every one of them in 2019.</p>
+      </header>
+      <ul class="fears">
+        <li><span class="ico-tile"><svg aria-hidden="true"><use href="#i-mask"/></svg></span><h3>“Who would listen to me?”</h3><p>You have the experience, but not the confidence that anyone wants to hear it.</p></li>
+        <li><span class="ico-tile"><svg aria-hidden="true"><use href="#i-chat"/></svg></span><h3>Not sure what to say</h3><p>You open LinkedIn, stare at the empty box, and close it again.</p></li>
+        <li><span class="ico-tile"><svg aria-hidden="true"><use href="#i-users"/></svg></span><h3>Afraid it sounds like bragging</h3><p>Talking about your work feels proud, so you say nothing at all.</p></li>
+        <li><span class="ico-tile"><svg aria-hidden="true"><use href="#i-book"/></svg></span><h3>Faith and business, kept apart</h3><p>You’re not sure how much of your faith belongs in your feed.</p></li>
+        <li><span class="ico-tile"><svg aria-hidden="true"><use href="#i-pause"/></svg></span><h3>Post once, then go quiet</h3><p>A burst of effort, then months of silence while life gets busy.</p></li>
+        <li><span class="ico-tile"><svg aria-hidden="true"><use href="#i-video"/></svg></span><h3>Freezing on camera</h3><p>Video feels like the right move, and the most uncomfortable one.</p></li>
+      </ul>
+      <p class="familiar-foot">The fix isn’t a louder you. It’s a clearer one. <a href="#services">Here’s how we get there<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services" id="services" aria-labelledby="svc-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <h2 id="svc-title" class="h2">Ways we work together</h2>
+        <p class="lede">Clarity about who you are. A voice that sounds like you. Visibility with the people you’re called to serve.</p>
+      </header>
+      <div class="svc-grid">
+        <article class="svc">
+          <span class="ico-tile ico-gold"><svg aria-hidden="true"><use href="#i-compass"/></svg></span>
+          <h3>Personal brand strategy</h3>
+          <p>Your story, your audience and the one thing you want to be known for, with the words that make the right client say, “that’s me.”</p>
+          <ul class="chips"><li>Your story</li><li>Positioning</li><li>Messaging</li><li>Profile makeover</li></ul>
+        </article>
+        <article class="svc">
+          <span class="ico-tile ico-gold"><svg aria-hidden="true"><use href="#i-pen"/></svg></span>
+          <h3>LinkedIn ghostwriting</h3>
+          <p>Posts written in your voice, from your stories, approved by you. Themes and series that build authority over time.</p>
+          <ul class="chips"><li>Posts in your voice</li><li>Content plan</li><li>Thought leadership</li></ul>
+        </article>
+        <article class="svc">
+          <span class="ico-tile ico-gold"><svg aria-hidden="true"><use href="#i-mic"/></svg></span>
+          <h3>Video &amp; testimony coaching</h3>
+          <p>Get comfortable on camera and tell your story with conviction, the way she learned to in her own first video.</p>
+          <ul class="chips"><li>On-camera confidence</li><li>Your testimony</li><li>LinkedIn video</li></ul>
+        </article>
+        <article class="svc">
+          <span class="ico-tile ico-gold"><svg aria-hidden="true"><use href="#i-signal"/></svg></span>
+          <h3>Visibility consulting</h3>
+          <p>Turn attention into relationships: referrals, partnerships and speaking invitations from the people you serve.</p>
+          <ul class="chips"><li>Referrals</li><li>Partnerships</li><li>Speaking</li></ul>
+        </article>
+      </div>
+      <div class="sec-cta"><a class="btn btn-navy btn-lg" href="#contact">Ask which one fits you<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+    </div>
+  </section>
+
+  <!-- ============ WHO ============ -->
+  <section class="who" aria-labelledby="who-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <h2 id="who-title" class="h2">Who she works with</h2>
+        <p class="lede">People with real experience and a calling, who are ready to be seen for it.</p>
+      </header>
+      <ul class="who-grid">
+        <li><span class="ico-tile"><svg aria-hidden="true"><use href="#i-sprout"/></svg></span><h3>Faith-driven founders</h3><p>Building a business that serves God and people, and ready to say so.</p></li>
+        <li><span class="ico-tile"><svg aria-hidden="true"><use href="#i-users"/></svg></span><h3>Coaches &amp; consultants</h3><p>Experts whose next client is already on LinkedIn, waiting to find them.</p></li>
+        <li><span class="ico-tile"><svg aria-hidden="true"><use href="#i-briefcase"/></svg></span><h3>Executives &amp; leaders</h3><p>Leaders who want their thinking to reach further than the meeting room.</p></li>
+        <li><span class="ico-tile"><svg aria-hidden="true"><use href="#i-mic"/></svg></span><h3>Authors &amp; speakers</h3><p>Messengers who need a steady stage between books, talks and events.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ STORY ============ -->
+  <section class="story" id="story" aria-labelledby="story-title">
+    <div class="wrap story-in">
+      <div class="story-side">
+        <h2 id="story-title" class="h2">It started with a dare</h2>
+        <p class="quote-line">“I’ll call you back in twenty minutes, and we’ll post it together.”</p>
+        <p>In 2019 Cassandra was a corporate recruiter in San Diego, with no personal brand, no business and no marketing plan. A business coach from Australia dared her to post her first LinkedIn video. She remembers thinking: who would listen to me?</p>
+        <figure class="ph ph-light story-ph" data-placeholder="photo">
+          <figcaption class="ph-label"><svg aria-hidden="true"><use href="#i-camera"/></svg><span><strong>Photo placeholder</strong>A still from her first LinkedIn video, 2019, 4:3</span></figcaption>
+        </figure>
+      </div>
+
+      <ol class="timeline" id="timeline">
+        <li><span class="t-when">2019</span><h3>The call</h3><p>A coach gives her twenty minutes and one rule: keep it to three lines.</p></li>
+        <li><span class="t-when">2019</span><h3>The first video</h3><p>Her name, what she cares about, and that she looks forward to connecting. Then they hit Post, together.</p></li>
+        <li><span class="t-when">2019</span><h3>Grinding in Grace</h3><p>She founds the company, and later trades California for Austin, Texas.</p></li>
+        <li><span class="t-when">2020</span><h3>The podcast</h3><p>The Grinding in Grace Podcast: fourteen episodes for every season of a woman’s journey.</p></li>
+        <li><span class="t-when">2023</span><h3>Local Business Person</h3><p>Named Local Business Person of 2023 on Alignable.</p></li>
+        <li><span class="t-when">Today</span><h3>58,600 people listening</h3><p>Founders and executives ask her to help them say it, too.</p></li>
       </ol>
     </div>
-    <button type="button" class="prompter-toggle" id="prompter-toggle" aria-pressed="false" aria-label="Pause the teleprompter"><svg aria-hidden="true"><use href="#i-pause"/></svg></button>
-    </div>
 
-    <div class="desk">
-      <p class="desk-lead">Personal brand strategist and LinkedIn ghostwriter for faith-driven founders, coaches and experts. Seven years ago this was her first script. Now she helps you write yours.</p>
-      <div class="desk-actions">
-        <a class="btn btn-live btn-lg" href="#contact"><span class="tally" aria-hidden="true"></span>Book a discovery call</a>
-        <a class="btn btn-ghost btn-lg" href="#your-turn">Take the dare</a>
-      </div>
-      <div class="tc" aria-hidden="true">
-        <span class="tc-label"><span class="tally"></span>Your take</span>
-        <span class="tc-num" id="tc">00:00:00</span>
-        <span class="tc-sub" id="tc-sub">She had twenty minutes.</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ THE DARE ============ -->
-  <section class="dare" id="dare" aria-labelledby="dare-title">
-    <div class="dare-head">
-      <p class="counter" aria-hidden="true">20<span class="colon">:</span>00</p>
-      <div class="dare-copy">
-        <h2 id="dare-title" class="h2">It started with a dare</h2>
-        <p class="spoken">“I’ll call you back in twenty minutes, and we’ll post it together.”</p>
-        <p>In 2019 Cassandra was a corporate recruiter in San Diego, with no personal brand, no business and no marketing plan. A business coach from Australia dared her to post her first LinkedIn video. She remembers thinking: who would listen to me?</p>
-        <p>He told her to keep it to three lines. Twenty minutes later he called back, and they hit Post, together. That one small act of courage changed the direction of her life.</p>
-      </div>
-    </div>
-
-    <ol class="tape" id="tape" tabindex="0" aria-label="Timeline, scroll sideways">
-      <li class="frame">
-        <figure class="mono"><img src="assets/cathedral-rock-la-jolla-san.webp" width="1024" height="729" alt="Old postcard of Cathedral Rock at La Jolla, near San Diego" loading="lazy"><span class="when">2019</span></figure><h3>San Diego</h3><p>A recruiter with no brand and no idea what to say on camera.</p>
-      </li>
-      <li class="frame">
-        <figure class="mono"><img src="assets/vintage-telephone.webp" width="1024" height="683" alt="A black rotary telephone by a window" loading="lazy" style="object-position:30% 70%"><span class="when">2019</span></figure><h3>The call</h3><p>A coach from Australia gives her twenty minutes.</p>
-      </li>
-      <li class="frame">
-        <figure class="mono"><img src="assets/vintage-agfa-movex-8-movie-camera-the.jpg" width="1920" height="2644" alt="A vintage Agfa Movex 8 movie camera" loading="lazy" style="object-position:50% 45%"><span class="when">2019</span></figure><h3>The first video</h3><p>Her name, what she cares about, and that she looks forward to connecting.</p>
-      </li>
-      <li class="frame">
-        <figure class="mono"><img src="assets/texas-state-capitol-austin-28.jpg" width="1920" height="2880" alt="The Texas State Capitol in Austin" loading="lazy" style="object-position:50% 30%"><span class="when">2019</span></figure><h3>Grinding in Grace</h3><p>She founds the company, and later trades California for Austin.</p>
-      </li>
-      <li class="frame">
-        <figure class="mono"><img src="assets/studio-microphone.webp" width="1024" height="683" alt="A studio condenser microphone" loading="lazy" style="object-position:50% 40%"><span class="when">2020</span></figure><h3>The podcast</h3><p>Fourteen episodes for every season of a woman’s journey.</p>
-      </li>
-      <li class="frame">
-        <figure class="mono"><video class="loop" autoplay muted loop playsinline preload="metadata" poster="assets/olivetti-dora-portable-typewriter-poster.jpg" width="854" height="480" aria-hidden="true"><source src="assets/olivetti-dora-portable-typewriter.webm" type="video/webm"></video><span class="when">Today</span></figure><h3>Writing for others</h3><p>Founders and executives ask her to help them say it, too.</p>
-      </li>
-      <li class="frame">
-        <figure class="mono"><img src="assets/austin-tx-moonlight-tower-with-the-moon.jpg" width="1920" height="2560" alt="One of Austin’s moonlight towers against a summer sky" loading="lazy" style="object-position:50% 30%"><span class="when">2023</span></figure><h3>Local Business Person</h3><p>Named Local Business Person of 2023 on Alignable.</p>
-      </li>
-    </ol>
-    <div class="track" aria-hidden="true"><span class="track-thumb"></span></div>
-  </section>
-
-  <!-- ============ YOUR TURN: the live dare ============ -->
-  <section class="turn" id="your-turn" aria-labelledby="turn-title">
-    <div class="turn-head">
-      <h2 id="turn-title" class="h2">Your turn on the prompter</h2>
-      <p>Fill in your three lines. Press record and you get the same twenty minutes she did. Say it once, don’t polish it, then post.</p>
-    </div>
-
-    <div class="studio" id="studio">
-      <div class="studio-top">
-        <div class="lamp lamp-sm" id="rec-lamp" aria-hidden="true"><span>Rec</span></div>
-        <p class="tape-count" aria-live="polite"><span class="sr">Time left: </span><span id="count">20:00</span></p>
-      </div>
-
-      <form class="script" id="script" autocomplete="off" onsubmit="return false">
-        <p class="sline" data-line="0">“Hi, I’m <label class="blank"><span class="sr">Your name</span><input id="f-name" name="name" type="text" placeholder="your name" maxlength="40"></label><span class="stop">.</span></p>
-        <p class="sline" data-line="1">Here’s what I’m passionate about: <label class="blank wide"><span class="sr">What you are passionate about</span><input id="f-passion" name="passion" type="text" placeholder="helping moms grow" maxlength="80"></label><span class="stop">.</span></p>
-        <p class="sline" data-line="2">I look forward to connecting.”</p>
-      </form>
-
-      <div class="studio-controls">
-        <button type="button" class="btn btn-live" id="rec"><span class="tally" aria-hidden="true"></span><span id="rec-label">Record my 20 minutes</span></button>
-        <button type="button" class="btn btn-ghost" id="copy"><svg class="ico" id="copy-ico" aria-hidden="true"><use href="#i-copy"/></svg><span id="copy-label" aria-live="polite">Copy my script</span></button>
-        <p class="studio-note" id="studio-note">The clock is how she started. Nobody is watching but you.</p>
+    <!-- the dare, for the visitor -->
+    <div class="wrap">
+      <div class="dare" id="dare">
+        <div class="dare-copy">
+          <h3 class="h3">Your three lines</h3>
+          <p>The same script she was given. Fill in two blanks, copy it, and you have your first post.</p>
+          <form class="dare-form" autocomplete="off" onsubmit="return false">
+            <label><span>Your name</span><input id="f-name" type="text" placeholder="Cassandra" maxlength="40"></label>
+            <label><span>What you’re passionate about</span><input id="f-passion" type="text" placeholder="helping women lead with faith" maxlength="80"></label>
+          </form>
+        </div>
+        <div class="dare-card">
+          <p class="dare-script" id="dare-script" aria-live="polite">Hi, I’m <mark id="o-name">your name</mark>. Here’s what I’m passionate about: <mark id="o-passion">what lights you up</mark>. I look forward to connecting.</p>
+          <div class="dare-foot">
+            <span class="dare-time"><svg aria-hidden="true"><use href="#i-clock"/></svg>She had twenty minutes</span>
+            <button type="button" class="btn btn-gold" id="copy"><svg aria-hidden="true" id="copy-ico"><use href="#i-copy"/></svg><span id="copy-label">Copy my script</span></button>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ THE RUNDOWN: services ============ -->
-  <section class="rundown" id="rundown" aria-labelledby="rundown-title">
-    <div class="rundown-side">
-      <h2 id="rundown-title" class="h2">Ways we work together</h2>
-      <p class="spoken-sm">Clarity about who you are. A voice that sounds like you. Visibility with the people you’re called to serve.</p>
-      <a class="btn btn-live" href="#contact"><span class="tally" aria-hidden="true"></span>Ask which fits you</a>
-    </div>
-
-    <div class="sheet">
-      <div class="block">
-        <h3 class="block-name">Clarity</h3>
-        <ul>
-          <li class="row"><span class="r-name">Personal brand strategy</span><span class="r-desc">Your story, your audience and the one thing you want to be known for.</span><span class="r-fmt" data-placeholder title="To confirm with Cassandra">1:1</span></li>
-          <li class="row"><span class="r-name">Messaging &amp; positioning</span><span class="r-desc">The words that make the right client say, “that’s me.”</span><span class="r-fmt" data-placeholder title="To confirm with Cassandra">1:1</span></li>
-          <li class="row"><span class="r-name">LinkedIn profile makeover</span><span class="r-desc">Headline, About, banner and featured section, rewritten to convert.</span><span class="r-fmt" data-placeholder title="To confirm with Cassandra">Done with you</span></li>
-        </ul>
+  <!-- ============ OLD WAY / NEW WAY ============ -->
+  <section class="ways" aria-labelledby="ways-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <h2 id="ways-title" class="h2">Most people still build a brand the old way</h2>
+        <p class="lede">Grinding in grace means doing the work wholeheartedly, without carrying it alone.</p>
+      </header>
+      <div class="ways-grid">
+        <div class="way way-old">
+          <h3>The old way</h3>
+          <ul>
+            <li><svg aria-hidden="true"><use href="#i-x"/></svg>Waiting until you feel ready</li>
+            <li><svg aria-hidden="true"><use href="#i-x"/></svg>Borrowing someone else’s voice</li>
+            <li><svg aria-hidden="true"><use href="#i-x"/></svg>Leaving your faith at the door</li>
+            <li><svg aria-hidden="true"><use href="#i-x"/></svg>Posting only when there’s big news</li>
+            <li><svg aria-hidden="true"><use href="#i-x"/></svg>Chasing likes instead of relationships</li>
+          </ul>
+        </div>
+        <div class="way way-new">
+          <h3>The grace way</h3>
+          <ul>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Taking the dare before you feel ready</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Writing in a voice that sounds like you</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Letting your values lead the message</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Showing up steadily with your story</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Building relationships that turn into referrals</li>
+          </ul>
+        </div>
       </div>
-      <div class="block">
-        <h3 class="block-name">Voice</h3>
-        <ul>
-          <li class="row"><span class="r-name">LinkedIn ghostwriting</span><span class="r-desc">Posts written in your voice, from your stories, approved by you.</span><span class="r-fmt" data-placeholder title="To confirm with Cassandra">Monthly</span></li>
-          <li class="row"><span class="r-name">Thought leadership plan</span><span class="r-desc">The themes, series and points of view that build authority.</span><span class="r-fmt" data-placeholder title="To confirm with Cassandra">Quarterly</span></li>
-          <li class="row"><span class="r-name">Video &amp; testimony coaching</span><span class="r-desc">Get comfortable on camera and tell your story with conviction.</span><span class="r-fmt" data-placeholder title="To confirm with Cassandra">1:1</span></li>
-        </ul>
-      </div>
-      <div class="block">
-        <h3 class="block-name">Visibility</h3>
-        <ul>
-          <li class="row"><span class="r-name">Visibility consulting</span><span class="r-desc">Turn attention into referrals, partnerships and speaking invitations.</span><span class="r-fmt" data-placeholder title="To confirm with Cassandra">1:1</span></li>
-          <li class="row"><span class="r-name">Unlock Your Voice</span><span class="r-desc">A free LinkedIn Live training for anyone ready to start showing up.</span><span class="r-fmt" data-placeholder title="To confirm with Cassandra">Free</span></li>
-        </ul>
-      </div>
+      <div class="sec-cta"><a class="btn btn-gold btn-lg" href="#contact">Start the grace way<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
     </div>
   </section>
 
-  <!-- ============ AUDIENCE ============ -->
-  <section class="audience" aria-labelledby="aud-title">
-    <h2 id="aud-title" class="sr">Her audience</h2>
-    <p class="big-num" aria-hidden="true">58,600</p>
-    <div class="aud-copy">
-      <p class="spoken">people now listen when she speaks on LinkedIn. In 2019 the number was zero.</p>
-      <p>No marketing degree, no agency, no ad budget. Just 1,348 honest posts, a story told again and again, and faith that her voice was worth hearing. That’s the method she teaches.</p>
-    </div>
-  </section>
-
-  <!-- ============ CALLS: testimonials ============ -->
-  <section class="calls" aria-labelledby="calls-title">
-    <h2 id="calls-title" class="h2">On the line</h2>
-    <figure class="call call-main">
-      <blockquote><p>“Love her passion to help others grow in grace!”</p></blockquote>
-      <figcaption><span class="tally" aria-hidden="true"></span>Trixie Torres, recommendation on Alignable</figcaption>
-    </figure>
-    <figure class="call">
-      <blockquote><p>“She first loves the Lord.”</p></blockquote>
-      <figcaption><span class="tally" aria-hidden="true"></span>Madelene Roserie-Hargrove, on Alignable</figcaption>
-    </figure>
-    <figure class="call">
-      <blockquote><p>“I thoroughly enjoy listening to Cassie.”</p></blockquote>
-      <figcaption><span class="tally" aria-hidden="true"></span>Podcast listener, review on Apple Podcasts</figcaption>
-    </figure>
-  </section>
-
-  <!-- ============ FAITH ============ -->
-  <section class="grace" aria-labelledby="grace-title">
-    <blockquote class="verse">
-      <p>“For we are his workmanship, created in Christ Jesus unto good works.”</p>
-      <cite>Ephesians 2:10</cite>
-    </blockquote>
-    <div class="grace-row">
-      <figure class="mono grace-fig">
-        <img src="assets/manuscript-leaf-with-the-opening-of-the.jpg" width="1920" height="1440" alt="Medieval manuscript leaf opening Saint Paul’s letter to the Ephesians" loading="lazy" style="object-position:30% 40%">
-        <figcaption>Paul’s letter to the Ephesians, France, 13th century. The first thought leaders wrote letters.</figcaption>
+  <!-- ============ KIND WORDS ============ -->
+  <section class="words" aria-labelledby="words-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <h2 id="words-title" class="h2">Kind words</h2>
+        <p class="lede">From people who know her work, on Alignable and Apple Podcasts.</p>
+      </header>
+      <figure class="word-main">
+        <svg class="qmark" viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V22C0 9.6 6.4 2.3 19 0l2 5.4C13.7 7.4 10.3 11.4 10 17h9v19zm27 0V22C27 9.6 33.4 2.3 46 0l2 5.4C40.7 7.4 37.3 11.4 37 17h9v19z" fill="currentColor"/></svg>
+        <blockquote><p>Love her passion to help others grow in grace!</p></blockquote>
+        <figcaption><strong>Trixie Torres</strong><span>Recommendation on Alignable</span></figcaption>
       </figure>
-      <div class="grace-copy">
-        <h2 id="grace-title" class="h2">Grinding in His strength</h2>
-        <p>Grinding <em>in</em> grace means doing the work wholeheartedly, without carrying it alone. It’s learning to cast our cares on Him, and building a brand that points beyond ourselves.</p>
-        <p class="mission">Her personal mission: to love God and to love mankind.</p>
+      <div class="word-pair">
+        <figure class="word">
+          <blockquote><p>“She first loves the Lord.”</p></blockquote>
+          <figcaption><strong>Madelene Roserie-Hargrove</strong><span>Recommendation on Alignable</span></figcaption>
+        </figure>
+        <figure class="word">
+          <span class="stars" role="img" aria-label="Rated 5 out of 5"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
+          <blockquote><p>“I thoroughly enjoy listening to Cassie.”</p></blockquote>
+          <figcaption><strong>Podcast listener</strong><span>Review on Apple Podcasts</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <h2 id="about-title" class="h2">Meet Cassandra</h2>
+        <p class="lede">Founder of Grinding in Grace, podcast host and personal brand strategist in Austin, Texas.</p>
+      </header>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3 class="h3">From recruiter to brand strategist</h3>
+          <p><strong>Cassandra Robinson</strong> was a corporate recruiter in San Diego when she told her own story on camera for the first time. That same year, 2019, she founded Grinding in Grace to help faith-driven professionals do the same.</p>
+          <p>More than 1,300 honest posts later, she writes, coaches and consults for founders, coaches and leaders who want a brand that points beyond themselves.</p>
+          <p class="creds">Founder, Grinding in Grace · Host, The Grinding in Grace Podcast · Local Business Person 2023, Alignable</p>
+          <blockquote class="verse"><p>“For we are his workmanship, created in Christ Jesus unto good works.”</p><cite>Ephesians 2:10</cite></blockquote>
+          <ul class="ticks">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Based in Austin, Texas</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Works with clients across the U.S.</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Her mission: to love God and to love mankind</li>
+          </ul>
+        </div>
+        <figure class="ph ph-light about-ph" data-placeholder="photo">
+          <figcaption class="ph-label"><svg aria-hidden="true"><use href="#i-camera"/></svg><span><strong>Photo placeholder</strong>Cassandra speaking or at work, portrait, 4:5</span></figcaption>
+        </figure>
       </div>
     </div>
   </section>
 
   <!-- ============ PODCAST ============ -->
   <section class="podcast" id="podcast" aria-labelledby="pod-title">
-    <div class="pod-side">
-      <h2 id="pod-title" class="h2">The Grinding in Grace Podcast</h2>
-      <p>Interview-style and faith-focused, for every season of a woman’s journey. Fourteen episodes, rated 5.0 on Apple Podcasts.</p>
-      <figure class="mono pod-fig"><img src="assets/radio-announcer-ebba-jakobson-lilius-in-a.jpg" width="1920" height="1892" alt="A 1930s radio announcer at work with a desk microphone" loading="lazy" style="object-position:50% 35%"><figcaption>Ebba Jakobson-Lilius on Yle radio, 1930s</figcaption></figure>
-      <a class="btn btn-ghost" href="https://podcasts.apple.com/us/podcast/the-grinding-in-grace-podcast/id1520332561" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-mic"/></svg>Listen on Apple Podcasts</a>
+    <div class="wrap pod-in">
+      <div class="pod-side">
+        <figure class="ph ph-dark pod-ph" data-placeholder="cover">
+          <figcaption class="ph-label"><svg aria-hidden="true"><use href="#i-mic"/></svg><span><strong>Cover art</strong>Podcast artwork, square</span></figcaption>
+        </figure>
+        <h2 id="pod-title" class="h2">The Grinding in Grace Podcast</h2>
+        <p>Interview-style and faith-focused, for every season of a woman’s journey.</p>
+        <p class="pod-rating"><span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>5.0 on Apple Podcasts · 14 episodes</p>
+        <a class="btn btn-gold" href="https://podcasts.apple.com/us/podcast/the-grinding-in-grace-podcast/id1520332561" target="_blank" rel="noopener">Listen on Apple Podcasts<svg aria-hidden="true"><use href="#i-external"/></svg></a>
+      </div>
+      <ol class="episodes">
+        <li><time datetime="2021-04-16">Apr 2021</time><div><strong>Hannah Diller</strong><span>God’s image bearers, and learning to enter His rest</span></div></li>
+        <li><time datetime="2021-02-27">Feb 2021</time><div><strong>Nancy John</strong><span>Mindfulness, insecurity and your salvation story</span></div></li>
+        <li><time datetime="2021-02-16">Feb 2021</time><div><strong>Teresa Devine</strong><span>From Fortune 500 burnout to a life that puts God first</span></div></li>
+        <li><time datetime="2021-01-15">Jan 2021</time><div><strong>New Year reflections</strong><span>Choosing God’s will and your creative gifts</span></div></li>
+        <li><time datetime="2020-12-11">Dec 2020</time><div><strong>Lisa Winbolt</strong><span>The Enneagram and sanctification</span></div></li>
+        <li><time datetime="2020-10-01">Oct 2020</time><div><strong>Big Al</strong><span>Equal contributor, not imposter</span></div></li>
+      </ol>
     </div>
-    <ol class="episodes">
-      <li><time datetime="2021-04-16">Apr 16, 2021</time><span class="ep-guest">Hannah Diller</span><span class="ep-topic">God’s image bearers, and learning to enter His rest</span></li>
-      <li><time datetime="2021-02-27">Feb 27, 2021</time><span class="ep-guest">Nancy John</span><span class="ep-topic">Mindfulness, insecurity and your salvation story</span></li>
-      <li><time datetime="2021-02-16">Feb 16, 2021</time><span class="ep-guest">Teresa Devine</span><span class="ep-topic">From Fortune 500 burnout to a life that puts God first</span></li>
-      <li><time datetime="2021-01-15">Jan 15, 2021</time><span class="ep-guest">New Year reflections</span><span class="ep-topic">Choosing God’s will and your creative gifts</span></li>
-      <li><time datetime="2020-12-11">Dec 11, 2020</time><span class="ep-guest">Lisa Winbolt</span><span class="ep-topic">The Enneagram and sanctification</span></li>
-      <li><time datetime="2020-10-01">Oct 1, 2020</time><span class="ep-guest">Big Al, part 2</span><span class="ep-topic">Equal contributor, not imposter</span></li>
-      <li><time datetime="2020-09-29">Sep 29, 2020</time><span class="ep-guest">Big Al, part 1</span><span class="ep-topic">Reclaiming ownership through entrepreneurship</span></li>
-      <li><time datetime="2020-09-04">Sep 4, 2020</time><span class="ep-guest">Vanessa Yu, part 2</span><span class="ep-topic">Raw and vulnerable before the Lord</span></li>
-    </ol>
   </section>
 
-  <!-- ============ NEXT LIVE ============ -->
-  <section class="next" aria-labelledby="next-title">
-    <div class="lamp lamp-sm" id="live-lamp" aria-hidden="true"><span>Live</span></div>
-    <h2 id="next-title" class="next-title">Unlock your voice</h2>
-    <p>A free LinkedIn Live training: clarify your message, build an authentic brand, create content with confidence, and stay human in the age of AI. If you’ve been waiting for the right time to show up, maybe this is your dare.</p>
-    <a class="btn btn-live btn-lg" href="https://www.linkedin.com/in/cassandra-robinson1/" target="_blank" rel="noopener"><span class="tally" aria-hidden="true"></span>Save my seat on LinkedIn</a>
+  <!-- ============ FREE TRAINING ============ -->
+  <section class="training" id="training" aria-labelledby="train-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <h2 id="train-title" class="h2">Not ready for a call? Start here.</h2>
+        <p class="lede">If you’ve been waiting for the right time to show up, maybe this is your dare.</p>
+      </header>
+      <div class="offer">
+        <span class="offer-tag">Free</span>
+        <h3>Unlock Your Voice</h3>
+        <p class="offer-sub">A free LinkedIn Live training with Cassandra</p>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Clarify your message</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Build an authentic personal brand</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Create content with confidence</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Stay human in the age of AI</li>
+        </ul>
+        <a class="btn btn-gold btn-lg btn-block" href="https://www.linkedin.com/in/cassandra-robinson1/" target="_blank" rel="noopener">Save my seat on LinkedIn<svg aria-hidden="true"><use href="#i-external"/></svg></a>
+      </div>
+    </div>
   </section>
 
-  <!-- ============ HOUSE LIGHTS: contact ============ -->
-  <section class="lights" id="contact" aria-labelledby="contact-title">
-    <div class="lights-copy">
-      <h2 id="contact-title" class="lights-title">Let’s talk.</h2>
-      <p class="spoken">Tell her what you’re building. She’ll help you find the words.</p>
-      <dl class="booking">
-        <div><dt>Discovery call</dt><dd data-placeholder title="To confirm with Cassandra">By video</dd></div>
-        <div><dt>Based in</dt><dd>Austin, Texas</dd></div>
-        <div><dt>Works with</dt><dd>Clients across the U.S.</dd></div>
-      </dl>
-      <a class="btn btn-live btn-lg" data-placeholder title="Email to confirm with Cassandra" href="mailto:hello@grindingingrace.com?subject=Discovery%20call&amp;body=Hi%20Cassandra%2C%20I%27d%20love%20to%20talk%20about%20building%20my%20brand."><span class="tally" aria-hidden="true"></span>Book a discovery call</a>
+  <!-- ============ FAQ ============ -->
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq-in">
+      <header class="sec-head">
+        <h2 id="faq-title" class="h2">Questions, answered</h2>
+        <p class="lede">Anything else, ask her on a discovery call.</p>
+      </header>
+      <div class="qa">
+        <details>
+          <summary>Who do you work with?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="qa-a"><p>Faith-driven founders, coaches, consultants, executives, authors and speakers who have real experience to share and want to build a personal brand on LinkedIn.</p></div>
+        </details>
+        <details>
+          <summary>Will ghostwritten posts really sound like me?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="qa-a"><p>That’s the point. Every post is written from your own stories and in your own voice, and nothing goes live until you’ve approved it.</p></div>
+        </details>
+        <details>
+          <summary>Do I have to talk about my faith?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="qa-a"><p>You decide how much you share. For some clients faith is the message; for others it’s the values underneath it. Either way, your brand should sound like the whole you.</p></div>
+        </details>
+        <details>
+          <summary>I’ve never really posted. Is it too late?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="qa-a"><p>Cassandra started in 2019 with no brand, no business and no marketing plan. Her first video was three lines long. Starting small is how it works.</p></div>
+        </details>
+        <details>
+          <summary>Where are you based?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="qa-a"><p>Austin, Texas. She works with clients across the U.S.</p></div>
+        </details>
+        <details>
+          <summary>How do we get started?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="qa-a"><p>Book a discovery call. Tell her what you’re building, and together you’ll work out which service fits where you are right now.</p></div>
+        </details>
+      </div>
     </div>
-    <figure class="mono lights-fig">
-      <img src="assets/congress-avenue-bridge.jpg" width="1920" height="1440" alt="Congress Avenue Bridge and downtown Austin, Texas" loading="lazy">
-      <figcaption>Austin, Texas</figcaption>
-    </figure>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-card">
+        <div class="contact-copy">
+          <h2 id="contact-title" class="h2">Let’s find your words, together.</h2>
+          <p>Tell her what you’re building. She’ll help you say it with clarity and conviction.</p>
+          <div class="contact-actions">
+            <a class="btn btn-gold btn-lg" data-placeholder="email" title="Email to confirm with Cassandra" href="mailto:hello@grindingingrace.com?subject=Discovery%20call&amp;body=Hi%20Cassandra%2C%20I%27d%20love%20to%20talk%20about%20building%20my%20brand.">Book a discovery call<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-line btn-lg" href="https://www.linkedin.com/in/cassandra-robinson1/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-in"/></svg>Message on LinkedIn</a>
+          </div>
+        </div>
+        <ul class="contact-list">
+          <li><span class="ico-tile ico-gold"><svg aria-hidden="true"><use href="#i-mail"/></svg></span><div><strong>Email</strong><a href="mailto:hello@grindingingrace.com" data-placeholder="email" title="Email to confirm with Cassandra">hello@grindingingrace.com</a></div></li>
+          <li><span class="ico-tile ico-gold"><svg aria-hidden="true"><use href="#i-in"/></svg></span><div><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/cassandra-robinson1/" target="_blank" rel="noopener">Cassandra Robinson</a></div></li>
+          <li><span class="ico-tile ico-gold"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><div><strong>Based in</strong><span>Austin, Texas · clients across the U.S.</span></div></li>
+        </ul>
+      </div>
+    </div>
   </section>
 
 </main>
 
 <footer class="foot">
-  <div class="foot-grid">
-    <p class="foot-sign">To love God and to love mankind.</p>
-    <nav class="foot-col" aria-label="Follow">
-      <h2>Follow</h2>
-      <ul>
-        <li><a href="https://www.linkedin.com/in/cassandra-robinson1/" target="_blank" rel="noopener">Cassandra on LinkedIn</a></li>
-        <li><a href="https://www.linkedin.com/company/grinding-in-grace/" target="_blank" rel="noopener">Grinding in Grace</a></li>
-        <li><a href="https://podcasts.apple.com/us/podcast/the-grinding-in-grace-podcast/id1520332561" target="_blank" rel="noopener">The podcast</a></li>
-      </ul>
-    </nav>
-    <div class="foot-col">
-      <h2>Studio</h2>
-      <ul>
-        <li>Austin, Texas</li>
-        <li><a href="mailto:hello@grindingingrace.com" data-placeholder title="Email to confirm with Cassandra">hello@grindingingrace.com</a></li>
-        <li><a href="#contact">Book a discovery call</a></li>
-      </ul>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="#top"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M43.6 18.2 A18 18 0 1 0 50 32 H35" fill="none" stroke="currentColor" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="14.5" r="5.5" class="brand-dot"/></svg>Grinding in Grace</a>
+        <p>To love God and to love mankind.</p>
+      </div>
+      <nav class="foot-col" aria-label="Explore">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#story">Her story</a></li>
+          <li><a href="#podcast">Podcast</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Follow">
+        <h2>Follow</h2>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/cassandra-robinson1/" target="_blank" rel="noopener">Cassandra on LinkedIn</a></li>
+          <li><a href="https://www.linkedin.com/company/grinding-in-grace/" target="_blank" rel="noopener">Grinding in Grace</a></li>
+          <li><a href="https://podcasts.apple.com/us/podcast/the-grinding-in-grace-podcast/id1520332561" target="_blank" rel="noopener">Apple Podcasts</a></li>
+        </ul>
+      </nav>
     </div>
-  </div>
-  <p class="foot-mark" aria-hidden="true">Grinding in Grace</p>
-  <div class="foot-base">
-    <span>© 2026 Grinding in Grace Media</span>
-    <a href="credits.html">Photo credits</a>
+    <div class="foot-base">
+      <span>© 2026 Grinding in Grace Media · Austin, Texas</span>
+      <a href="#top">Back to top</a>
+    </div>
   </div>
 </footer>
 

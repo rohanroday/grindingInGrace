@@ -74,6 +74,51 @@
         ],
         "createdAt": "2026-12-04T17:23:42.628Z",
         "reason": "Claude: warm house-light paper is the On Air contract's 'house lights up' close, which the credits page continues"
+      },
+      {
+        "rule": "icon-tile-stack",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-05T04:44:46.713Z",
+        "reason": "Services cards mirror the Lara Acosta reference the user asked to follow; other grids use side-by-side icons"
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-05T04:44:47.424Z",
+        "reason": "dare-card is a white LinkedIn post preview inside the navy builder panel, by design"
+      },
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "styles.css"
+        ],
+        "createdAt": "2026-12-05T04:44:48.134Z",
+        "reason": "Hatching marks the photo and video placeholder slots until real photos arrive"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "onest",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-05T04:44:48.843Z",
+        "reason": "New navy/gold world; DESIGN.md being rewritten"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "fraunces",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-05T04:44:49.549Z",
+        "reason": "New navy/gold world; DESIGN.md being rewritten"
       }
     ]
   }

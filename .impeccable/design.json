@@ -1,161 +1,212 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T23:10:00Z",
+  "generatedAt": "2026-12-05T12:00:00Z",
   "title": "Design System: Grinding in Grace",
   "extensions": {
     "colorMeta": {
-      "tally": { "role": "primary", "displayName": "Tally Red", "canonical": "#ff4433", "tonalRamp": ["#3d0a06", "#6e140c", "#a01e13", "#d22b1d", "#ff4433", "#ff7466", "#ffa69c", "#ffd6d1"] },
-      "tally-hover": { "role": "primary", "displayName": "Tally Hover", "canonical": "#ff5a48" },
-      "tally-ink": { "role": "primary", "displayName": "Tally Ink", "canonical": "#1a0607" },
-      "brass": { "role": "secondary", "displayName": "Lamp Brass", "canonical": "#b89463", "tonalRamp": ["#2a1f12", "#4a3820", "#6d532f", "#9a7a4c", "#b89463", "#d4b88a", "#e9d6b4", "#f8eedc"] },
-      "studio": { "role": "neutral", "displayName": "Studio", "canonical": "#120a10", "tonalRamp": ["#08050a", "#120a10", "#1f1018", "#33212b", "#5a3a45", "#937382", "#d9cdc4", "#f3ece3"] },
-      "glass": { "role": "neutral", "displayName": "Prompter Glass", "canonical": "#08050a" },
-      "rule": { "role": "neutral", "displayName": "Rule", "canonical": "#33212b" },
-      "paper": { "role": "neutral", "displayName": "Paper", "canonical": "#f3ece3" },
-      "paper-2": { "role": "neutral", "displayName": "Paper Two", "canonical": "#d9cdc4" },
-      "dim": { "role": "neutral", "displayName": "Unlit Signage", "canonical": "#937382" },
-      "lamp-off": { "role": "neutral", "displayName": "Lamp Off", "canonical": "#2b1a21" },
-      "house-cue": { "role": "neutral", "displayName": "House Cue", "canonical": "#3b1a21", "tonalRamp": ["#120a10", "#150c13", "#1f1018", "#33161e", "#3b1a21"] },
-      "house": { "role": "neutral", "displayName": "House Paper", "canonical": "#f2e8dc", "tonalRamp": ["#261018", "#5a3a45", "#6b4a55", "#a08690", "#cdbcb4", "#e3d6ca", "#f2e8dc", "#faf5ef"] },
-      "house-ink": { "role": "neutral", "displayName": "House Ink", "canonical": "#261018" },
-      "house-2": { "role": "neutral", "displayName": "House Two", "canonical": "#5a3a45" }
+      "navy": {
+        "role": "neutral",
+        "displayName": "Navy",
+        "canonical": "#0b1530",
+        "tonalRamp": [
+          "#070f24",
+          "#0b1530",
+          "#13213f",
+          "#1c2d52",
+          "#2a3f6b",
+          "#97a3bf",
+          "#c2cadc",
+          "#ffffff"
+        ]
+      },
+      "gold": {
+        "role": "primary",
+        "displayName": "Warm Gold",
+        "canonical": "#d6b062",
+        "tonalRamp": [
+          "#8a6418",
+          "#d6b062",
+          "#e8c886",
+          "#e7d4ab",
+          "#f5ecd8",
+          "#fbf7ee"
+        ]
+      },
+      "gold-deep": {
+        "role": "primary",
+        "displayName": "Gold on White",
+        "canonical": "#8a6418"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#0e1a33",
+        "tonalRamp": [
+          "#0e1a33",
+          "#3f4b66",
+          "#5c6781"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff"
+      },
+      "mist": {
+        "role": "neutral",
+        "displayName": "Mist",
+        "canonical": "#f4f5f9"
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "#e2e5ee"
+      }
     },
     "typographyMeta": {
-      "display": { "displayName": "Prompter Display", "purpose": "Teleprompter lines; the active line is the h1 at weight 800, wdth 112." },
-      "headline": { "displayName": "Headline", "purpose": "Section headings, sentence case, balanced." },
-      "signage": { "displayName": "Signage", "purpose": "Uppercase wdth 125 block names, Unlock your voice title, lamp lettering; same face in sentence case for the contact title and footer mark." },
-      "numeral": { "displayName": "Numeral", "purpose": "20:00 counter, 58,600 audience figure, countdowns. Tabular." },
-      "voice": { "displayName": "Voice", "purpose": "Spoken lines and quotes in Bodoni Moda; scripture and sign-off in italic." },
-      "voice-sm": { "displayName": "Voice Small", "purpose": "Side-column spoken line in the rundown." },
-      "title": { "displayName": "Title", "purpose": "Service names, frame titles, episode guests." },
-      "body": { "displayName": "Body", "purpose": "Running copy, 30 to 58ch measures." },
-      "label": { "displayName": "Label", "purpose": "Dates, formats, captions, nav. Sentence case." },
-      "stamp": { "displayName": "Date Stamp", "purpose": "Year stamp on timeline pictures." }
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero h1, Onest 800; line two in gold."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Centred section headings, balanced."
+      },
+      "title": {
+        "displayName": "Card Title",
+        "purpose": "Service, timeline and card headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text and ledes."
+      },
+      "voice": {
+        "displayName": "Voice",
+        "purpose": "Fraunces italic for quotes, scripture and the sign-off only."
+      }
     },
     "shadows": [
-      { "name": "glass-recess", "value": "inset 0 1px 0 rgba(255,255,255,0.05), 0 40px 80px -40px rgba(0,0,0,0.9)", "purpose": "Prompter and studio panels set into the console." },
-      { "name": "prompter-underglow", "value": "0 -24px 70px -40px rgba(255,68,51,0.4)", "purpose": "Added to the prompter: the lamp's light falling on the glass." },
-      { "name": "recording", "value": "inset 0 0 0 2px rgba(255,68,51,0.7)", "purpose": "Studio panel outline while recording." },
-      { "name": "lamp-glow", "value": "inset 0 0 0 1px rgba(90,12,6,0.6), inset 0 0 22px rgba(120,12,6,0.5), 0 0 34px 4px rgba(255,68,51,0.42), 0 0 110px 22px rgba(255,68,51,0.13)", "purpose": "Lit lamp face only; the only glow in the system." },
-      { "name": "lamp-bezel", "value": "inset 0 1px 0 rgba(255,242,214,0.65), inset 0 -1px 0 rgba(60,40,20,0.7), 0 18px 40px -20px rgba(0,0,0,0.9)", "purpose": "Brass bezel highlight, shadow and drop." },
-      { "name": "button-live", "value": "0 8px 20px -12px rgba(0,0,0,0.8)", "purpose": "Live button at rest; hover 0 12px 26px -12px rgba(0,0,0,0.85)." },
-      { "name": "hairline", "value": "inset 0 1px 0 #33212b", "purpose": "Row and list dividers on studio; rgba(38,16,24,0.16) on house paper." }
+      {
+        "name": "card",
+        "value": "0 1px 2px rgba(14,26,51,.04), 0 14px 32px -18px rgba(14,26,51,.16)",
+        "purpose": "Resting cards"
+      },
+      {
+        "name": "lift",
+        "value": "0 2px 4px rgba(14,26,51,.05), 0 26px 48px -22px rgba(14,26,51,.26)",
+        "purpose": "Hovered service cards"
+      },
+      {
+        "name": "offer",
+        "value": "0 30px 70px -26px rgba(214,176,98,.55)",
+        "purpose": "Offset gold glow under the free-training card"
+      }
     ],
     "motion": [
-      { "name": "ease", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Default expo-out for state changes, prompter roll, rises." },
-      { "name": "ease-io", "value": "cubic-bezier(0.65, 0, 0.35, 1)", "purpose": "House lights coming up (1.4s)." },
-      { "name": "lamp-power", "value": "1.4s steps(1) 0.15s", "purpose": "Stepped flicker as the hero lamp powers on." },
-      { "name": "prompter-roll", "value": "1100ms", "purpose": "Script advance on load at 0.9s, 1.9s, 3s." },
-      { "name": "rise", "value": "opacity 900ms, translateY(28px) 1100ms, 70ms stagger (max 6)", "purpose": "Quiet section entrances." },
-      { "name": "houselights-scroll", "value": "animation-timeline: scroll(root), #120a10 to #3b1a21", "purpose": "Ground warms continuously with scroll." },
-      { "name": "press", "value": "translateY(1px) scale(0.98), 140ms", "purpose": "Button press." }
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All transitions and the hero entrance"
+      },
+      {
+        "name": "hero-rise",
+        "value": "1000ms, 80-700ms stagger, 18px + 6px blur",
+        "purpose": "The one authored load moment"
+      },
+      {
+        "name": "timeline-fill",
+        "value": "scroll-linked scaleY",
+        "purpose": "Reading progress through her story"
+      },
+      {
+        "name": "faq",
+        "value": "380ms block-size via ::details-content",
+        "purpose": "Accordion open/close"
+      }
     ],
     "breakpoints": [
-      { "name": "phone", "value": "720px" },
-      { "name": "tablet", "value": "1080px" }
+      {
+        "name": "lg",
+        "value": "1024px",
+        "purpose": "Fears grid to 2 columns"
+      },
+      {
+        "name": "md",
+        "value": "900px",
+        "purpose": "Menu collapses; two-column sections stack"
+      },
+      {
+        "name": "sm",
+        "value": "640px",
+        "purpose": "Single-column grids, full-width CTAs, 68px nav"
+      },
+      {
+        "name": "xs",
+        "value": "380px",
+        "purpose": "Facts and footer to one column"
+      }
     ]
   },
   "components": [
     {
-      "name": "Live Button",
+      "name": "Gold Button",
       "kind": "button",
-      "refersTo": "button-live",
-      "description": "Tally key for every booking and recording action, with a leading ink dot.",
-      "html": "<a class=\"ds-btn-live\" href=\"#\"><span class=\"ds-tally\"></span>Book a discovery call</a>",
-      "css": ".ds-btn-live { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 46px; padding: 0 1.2rem; border-radius: 10px; background: #ff4433; color: #1a0607; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 0.97rem; font-variation-settings: 'wdth' 108; letter-spacing: -0.005em; text-decoration: none; box-shadow: 0 8px 20px -12px rgba(0,0,0,0.8); transition: transform 140ms cubic-bezier(0.16,1,0.3,1), background-color 200ms cubic-bezier(0.16,1,0.3,1), box-shadow 300ms cubic-bezier(0.16,1,0.3,1); } .ds-btn-live:hover { background: #ff5a48; box-shadow: 0 12px 26px -12px rgba(0,0,0,0.85); } .ds-btn-live:active { transform: translateY(1px) scale(0.98); } .ds-btn-live:focus-visible { outline: 2px solid #ff4433; outline-offset: 4px; } .ds-tally { width: 9px; height: 9px; border-radius: 50%; background: #1a0607; flex: none; }"
+      "refersTo": "btn-gold",
+      "description": "Primary pill CTA, navy text on gold.",
+      "html": "<a class=\"ds-btn-gold\" href=\"#\">Book a discovery call</a>",
+      "css": ".ds-btn-gold{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:#d6b062;color:#070f24;font-family:Onest,system-ui,sans-serif;font-weight:700;font-size:.95rem;text-decoration:none;box-shadow:0 10px 24px -12px rgba(214,176,98,.7)}"
     },
     {
-      "name": "Ghost Button",
-      "kind": "button",
-      "refersTo": "button-ghost",
-      "description": "Secondary action on studio: transparent with a paper ring.",
-      "html": "<button class=\"ds-btn-ghost\" type=\"button\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"8.5\" y=\"2.5\" width=\"7\" height=\"12\" rx=\"3.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M5 11a7 7 0 0 0 14 0M12 18v3.5M8 21.5h8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>Listen on Apple Podcasts</button>",
-      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 46px; padding: 0 1.2rem; border: 0; border-radius: 10px; background: #120a10; color: #f3ece3; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 0.97rem; font-variation-settings: 'wdth' 108; cursor: pointer; box-shadow: inset 0 0 0 1.5px rgba(243,236,227,0.28); transition: box-shadow 300ms cubic-bezier(0.16,1,0.3,1), transform 140ms; } .ds-btn-ghost:hover { box-shadow: inset 0 0 0 1.5px #f3ece3; } .ds-btn-ghost:active { transform: translateY(1px) scale(0.98); } .ds-btn-ghost:focus-visible { outline: 2px solid #ff4433; outline-offset: 4px; }"
+      "name": "Hero Badge",
+      "kind": "badge",
+      "refersTo": "badge",
+      "description": "Pill link to the free training with a pulsing dot.",
+      "html": "<a class=\"ds-badge\" href=\"#\"><span class=\"ds-dot\"></span>Free LinkedIn Live: Unlock Your Voice</a>",
+      "css": ".ds-badge{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:8px 16px;border-radius:999px;background:rgba(214,176,98,.09);border:1px solid rgba(214,176,98,.38);color:#e8c886;font:600 .86rem Onest,system-ui,sans-serif;text-decoration:none}.ds-dot{width:8px;height:8px;border-radius:50%;background:#d6b062}"
     },
     {
-      "name": "ON AIR Lamp",
-      "kind": "custom",
-      "refersTo": "lamp",
-      "description": "Brass-framed light box with two screws; lit face in tally with the only glow in the system.",
-      "html": "<div class=\"ds-lamp\"><span>On air</span></div>",
-      "css": ".ds-lamp { position: relative; display: inline-block; padding: 11px 18px; border-radius: 4px; background: linear-gradient(180deg, #d4b88a 0%, #9a7a4c 48%, #b89463 100%); box-shadow: inset 0 1px 0 rgba(255,242,214,0.65), inset 0 -1px 0 rgba(60,40,20,0.7), 0 18px 40px -20px rgba(0,0,0,0.9); } .ds-lamp::before, .ds-lamp::after { content: ''; position: absolute; top: 50%; width: 6px; height: 6px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #f4e2bf, #6d532f 70%); transform: translateY(-50%); } .ds-lamp::before { left: 6px; } .ds-lamp::after { right: 6px; } .ds-lamp span { display: block; padding: 0.3em 1em 0.34em; border-radius: 2px; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 900; font-variation-settings: 'wdth' 125; text-transform: uppercase; font-size: 2rem; line-height: 1; letter-spacing: 0.12em; background: #2b1a21; color: #8a6470; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.6), inset 0 6px 14px rgba(0,0,0,0.5); transition: background-color 400ms, color 400ms, box-shadow 600ms; } .ds-lamp:hover span { color: #fff6ee; background: radial-gradient(ellipse 80% 110% at 50% 45%, #ff4433 0%, #ff4433 52%, #b8231a 100%); box-shadow: inset 0 0 0 1px rgba(90,12,6,0.6), inset 0 0 22px rgba(120,12,6,0.5), 0 0 34px 4px rgba(255,68,51,0.42), 0 0 110px 22px rgba(255,68,51,0.13); }"
-    },
-    {
-      "name": "Teleprompter",
-      "kind": "custom",
-      "refersTo": "prompter",
-      "description": "Recessed glass with a tally cue; the active line in paper, the rest dimmed.",
-      "html": "<div class=\"ds-prompter\"><svg class=\"ds-cue\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 3l15 9-15 9z\" fill=\"currentColor\"/></svg><p class=\"ds-line\">Here’s what I’m passionate about:</p><p class=\"ds-line ds-on\">Build your brand for His Kingdom.</p><p class=\"ds-line\">I look forward to connecting.</p></div>",
-      "css": ".ds-prompter { position: relative; background: #08050a; border-radius: 20px; padding: 2rem 2rem 2rem 4rem; box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), 0 40px 80px -40px rgba(0,0,0,0.9), 0 -24px 70px -40px rgba(255,68,51,0.4); font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; } .ds-cue { position: absolute; left: 1.4rem; top: 50%; width: 20px; color: #ff4433; transform: translateY(-50%); } .ds-line { margin: 0; padding: 0.14em 0; font-weight: 700; font-size: 1.5rem; line-height: 1.08; letter-spacing: -0.035em; color: rgba(243,236,227,0.54); transition: color 600ms cubic-bezier(0.16,1,0.3,1); } .ds-line.ds-on { color: #f3ece3; font-weight: 800; font-variation-settings: 'wdth' 112; font-size: 2.4rem; letter-spacing: -0.03em; } .ds-line:hover { color: #f3ece3; }"
-    },
-    {
-      "name": "Script Blank",
-      "kind": "input",
-      "refersTo": "studio-panel",
-      "description": "Inline fill-in inside a script line; 3px underline that turns tally on focus.",
-      "html": "<p class=\"ds-sline\">Hi, I’m <input class=\"ds-blank\" type=\"text\" placeholder=\"your name\">.</p>",
-      "css": ".ds-sline { margin: 0; padding: 1.5rem; background: #08050a; border-radius: 20px; color: #f3ece3; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 2rem; line-height: 1.22; letter-spacing: -0.03em; } .ds-blank { width: 10ch; font: inherit; color: #f3ece3; background: transparent; border: 0; border-radius: 0; border-bottom: 3px solid rgba(243,236,227,0.35); padding: 0 0.1em; transition: border-color 200ms cubic-bezier(0.16,1,0.3,1); } .ds-blank::placeholder { color: rgba(243,236,227,0.55); font-weight: 600; } .ds-blank:focus { outline: none; border-bottom-color: #ff4433; }"
-    },
-    {
-      "name": "Console",
-      "kind": "nav",
-      "refersTo": "console",
-      "description": "Sticky studio console: wordmark, three links, compact live button.",
-      "html": "<header class=\"ds-console\"><a class=\"ds-mark\" href=\"#\">Grinding in Grace</a><nav><a href=\"#\">The dare</a><a href=\"#\">Services</a><a href=\"#\">Podcast</a></nav><a class=\"ds-cbtn\" href=\"#\"><span></span>Book a call</a></header>",
-      "css": ".ds-console { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; height: 68px; padding: 0 32px; background: rgba(18,10,16,0.94); box-shadow: 0 1px 0 #33212b; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; color: #f3ece3; } .ds-mark { font-weight: 800; font-variation-settings: 'wdth' 120; font-size: 1.08rem; letter-spacing: -0.02em; color: #f3ece3; text-decoration: none; } .ds-console nav { display: flex; gap: 2rem; } .ds-console nav a { font-size: 0.95rem; color: #d9cdc4; text-decoration: none; transition: color 160ms; } .ds-console nav a:hover { color: #f3ece3; } .ds-console a:focus-visible { outline: 2px solid #ff4433; outline-offset: 4px; } .ds-cbtn { justify-self: end; display: inline-flex; align-items: center; gap: 0.6rem; min-height: 40px; padding: 0 1rem; border-radius: 10px; background: #ff4433; color: #1a0607; font-weight: 700; font-size: 0.92rem; text-decoration: none; } .ds-cbtn:hover { background: #ff5a48; } .ds-cbtn span { width: 9px; height: 9px; border-radius: 50%; background: #1a0607; }"
-    },
-    {
-      "name": "Tape Frame",
+      "name": "Service Card",
       "kind": "card",
-      "refersTo": "date-stamp",
-      "description": "Timeline frame: neutral grayscale 4:5 picture with a date stamp, title and line.",
-      "html": "<figure class=\"ds-frame\"><div class=\"ds-pic\"><span class=\"ds-when\">2019</span></div><h3>The call</h3><p>A coach from Australia gives her twenty minutes.</p></figure>",
-      "css": ".ds-frame { margin: 0; width: 260px; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; color: #f3ece3; } .ds-pic { position: relative; aspect-ratio: 4 / 5; border-radius: 12px; background: linear-gradient(160deg, #5c5a5b, #141213); filter: grayscale(1) contrast(1.08); overflow: hidden; transition: transform 1.2s cubic-bezier(0.16,1,0.3,1); } .ds-frame:hover .ds-pic { transform: scale(1.02); } .ds-when { position: absolute; left: 12px; bottom: 10px; padding: 0.28em 0.55em 0.24em; border-radius: 3px; background: rgba(12,9,10,0.78); color: #fff; font-weight: 700; font-variation-settings: 'wdth' 115; font-size: 0.82rem; letter-spacing: 0.06em; line-height: 1; font-variant-numeric: tabular-nums; } .ds-frame h3 { margin: 1.1rem 0 0; font-weight: 700; font-variation-settings: 'wdth' 108; font-size: 1.3rem; letter-spacing: -0.02em; line-height: 1.15; } .ds-frame p { margin: 0.4rem 0 0; color: #d9cdc4; font-size: 0.98rem; }"
+      "refersTo": "svc",
+      "description": "White card with navy icon tile, title, text and gold chips.",
+      "html": "<article class=\"ds-card\"><h3>Personal brand strategy</h3><p>Your story, your audience and the one thing you want to be known for.</p></article>",
+      "css": ".ds-card{padding:32px;border-radius:24px;background:#fff;border:1px solid #e2e5ee;box-shadow:0 1px 2px rgba(14,26,51,.04),0 14px 32px -18px rgba(14,26,51,.16);font-family:Onest,system-ui,sans-serif;color:#3f4b66}.ds-card h3{margin:0 0 10px;color:#0b1530;font-weight:800;letter-spacing:-.02em}"
     },
     {
-      "name": "Rundown Row",
-      "kind": "custom",
-      "refersTo": "studio-panel",
-      "description": "Service sheet row: name, description, format; bullet lights tally on hover.",
-      "html": "<div class=\"ds-row\"><span class=\"ds-rname\">LinkedIn ghostwriting</span><span class=\"ds-rdesc\">Posts written in your voice, from your stories, approved by you.</span><span class=\"ds-rfmt\">Monthly</span></div>",
-      "css": ".ds-row { position: relative; display: grid; grid-template-columns: 5fr 6fr auto; gap: 1.5rem; align-items: baseline; padding: 1.3rem 0 1.3rem 1.6rem; background: #120a10; box-shadow: inset 0 1px 0 #33212b; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; color: #f3ece3; transition: background-color 250ms; } .ds-row::before { content: ''; position: absolute; left: 0.2rem; top: 1.85rem; width: 8px; height: 8px; border-radius: 50%; background: #33212b; transition: background-color 200ms; } .ds-row:hover { background: #17101a; } .ds-row:hover::before { background: #ff4433; } .ds-rname { font-weight: 700; font-variation-settings: 'wdth' 106; font-size: 1.22rem; letter-spacing: -0.015em; } .ds-rdesc { color: #d9cdc4; font-size: 1rem; line-height: 1.5; } .ds-rfmt { font-weight: 600; font-variation-settings: 'wdth' 112; font-size: 0.92rem; color: #d9cdc4; white-space: nowrap; }"
+      "name": "Placeholder",
+      "kind": "media",
+      "refersTo": "ph",
+      "description": "Marked photo/video slot: dashed border, hatching, label with content and ratio.",
+      "html": "<figure class=\"ds-ph\"><figcaption>Photo placeholder: portrait, 4:5</figcaption></figure>",
+      "css": ".ds-ph{aspect-ratio:4/3;display:grid;place-items:end start;padding:16px;border-radius:24px;border:1.5px dashed rgba(19,33,63,.28);background:repeating-linear-gradient(135deg,rgba(19,33,63,.06) 0 1px,transparent 1px 16px),#eceff6;font:600 .82rem Onest,system-ui,sans-serif;color:#0b1530}"
     }
   ],
   "narrative": {
-    "northStar": "On Air",
-    "overview": "The page is a broadcast studio in the second the red light comes on. The ground is a plum-black studio, almost lightless; type is warm paper; and exactly one thing is coloured, the tally red that marks whatever is live, active or the next action. The hardware of the room (a brass-framed light box with two screws, teleprompter glass, a tape counter, a show rundown) carries the identity instead of ornament. Brass exists only as that hardware.\n\nTwo voices share the page. Archivo, a variable-width grotesque, is the studio: signage at full expansion, headings slightly expanded, UI at normal width. Bodoni Moda is the person speaking: quotes, spoken lines, scripture, the sign-off. As the visitor scrolls, the studio slowly warms (a scroll-linked lighting cue from #120a10 toward a deep plum-red), and at the contact section the house lights come up as one moment, flipping the ground to warm paper.\n\nDensity is generous and cinematic: very large sections (7 to 12rem apart), oversized numerals, few elements per viewport. Every picture is clean neutral black and white.",
+    "northStar": "Navy and warm gold",
+    "overview": "A premium personal-brand agency page on the structure of the Lara Acosta references: dark centred hero with a gold second headline line, a video frame overlapping a white facts strip, then alternating white, mist and navy bands of centred headings over cards. Cassandra's own story, script, podcast and faith supply the identity.",
     "keyCharacteristics": [
-      "One signal colour (tally red); nothing else is coloured.",
-      "Brass is lamp hardware only: bezel and screws.",
-      "Archivo for the studio, Bodoni Moda for the spoken voice.",
-      "Dark studio ground that warms on scroll and ends in a paper house-light close.",
-      "Neutral grayscale imagery with real date stamps.",
-      "Recessed glass panels (prompter, studio) instead of cards."
+      "Navy grounds, one gold accent",
+      "Onest 800 headings, Fraunces italic only for spoken words",
+      "Pill buttons and chips",
+      "Clearly marked photo and video placeholders",
+      "One hero entrance; functional motion after"
     ],
     "rules": [
-      { "name": "The One Signal Rule", "body": "Tally red marks live, active or the primary action, and nothing else. No second accent, no coloured headings, no tinted panels.", "section": "colors" },
-      { "name": "The Brass Is Hardware Rule", "body": "Brass appears only on the lamp bezel and screws. Dates, formats and labels run in paper-2.", "section": "colors" },
-      { "name": "The Lighting Cue Rule", "body": "The ground never changes by section blocks; it warms continuously with scroll and changes state once, when the house lights come up at the close.", "section": "colors" },
-      { "name": "The Two Voices Rule", "body": "Archivo is the studio, Bodoni Moda is the person. If the words are something someone says, set them in Bodoni Moda; everything else is Archivo.", "section": "typography" },
-      { "name": "The Width Is Volume Rule", "body": "Signage runs at wdth 125, headings at 112, buttons around 108, body at 100. Do not use weight alone to build hierarchy.", "section": "typography" },
-      { "name": "The Only Glow Rule", "body": "Only the lit lamp emits light, and the prompter below it catches its red spill. Buttons and other panels get soft dark shadows, never coloured halos.", "section": "elevation" }
+      "Only her real facts",
+      "No street address",
+      "No section eyebrows",
+      "Gold text on white uses gold-deep"
     ],
     "dos": [
-      "Do reserve tally (#ff4433) for live marks, active states and the primary action, with tally-ink text on it.",
-      "Do keep brass on lamp hardware only; set dates and formats in paper-2.",
-      "Do set spoken words, quotes and scripture in Bodoni Moda and everything else in Archivo, using the width axis (100 to 125) for hierarchy.",
-      "Do show every picture in neutral black and white (`grayscale(1) contrast(1.08) brightness(1.02)`) on a #141213 backing, with real dates where it is a moment in time.",
-      "Do use tabular figures for every counter, date and stamp.",
-      "Do build depth from recessed glass and lighting; let only the lit lamp glow.",
-      "Do honour reduced motion: the prompter rests on the h1, the lamp is lit without flicker, counters stay static, the loop video pauses, the house lights are simply up."
+      "Keep gold for actions, accents and progress",
+      "Tint secondary text from navy on dark bands",
+      "Replace placeholders with real photos at the same ratio"
     ],
     "donts": [
-      "Don't add a second accent colour or tint pictures (no plum blend, no duotone).",
-      "Don't put brass on text, rules or dates.",
-      "Don't put coloured glows on buttons or panels other than the lamp and the prompter's spill beneath it.",
-      "Don't draw dividers with borders; use the 1px inset hairline.",
-      "Don't set UI, labels or buttons in Bodoni Moda.",
-      "Don't add small uppercase eyebrows above headings; uppercase belongs to signage at display size."
+      "Lara's purple/orange or copy",
+      "Gold radial spotlights",
+      "Invented stats, logos or prices",
+      "Serif italic in the h1"
     ]
   }
 }
